@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "kissmap",
+    "slug": "kissmap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "kissmap",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dualite.kissmap",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Öpücük konumlarını kaydetmek ve haritada göstermek için konum izni gereklidir."
+      }
+    },
+    "android": {
+      "package": "com.dualite.kissmap",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Öpücük konumlarını kaydetmek ve haritada göstermek için konum izni gereklidir."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
